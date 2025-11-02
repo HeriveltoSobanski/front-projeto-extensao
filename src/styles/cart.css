@@ -266,3 +266,26 @@
   box-shadow: 0 2px 5px rgba(0,0,0,0.15);
   white-space: nowrap;
 }
+/* ===== Total abaixo do botão flutuante ===== */
+.floating-cart-total {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fff;
+  color: #ff6f00;
+  border-radius: 12px;
+  padding: 6px 14px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  transition: all 0.2s ease-in-out;
+}
+
+.floating-cart-total strong {
+  color: #ff6f00;
+}
+
+.floating-cart-total:hover {
+  transform: scale(1.05);
+}
